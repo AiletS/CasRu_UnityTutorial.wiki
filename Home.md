@@ -7,7 +7,6 @@
 
 早速学んでみよう
 ===
-
 サムネ|タイトル
 :---|:---
-![](CasRu_UnityTutorial/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
+![](wiki/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
