@@ -10,4 +10,4 @@
 
 サムネ|タイトル
 :---|:---
-![](Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
+![](wiki/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
