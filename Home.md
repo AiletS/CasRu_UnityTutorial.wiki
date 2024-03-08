@@ -10,4 +10,4 @@
 
 サムネ|タイトル
 :---|:---
-![](wiki/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
+![](CasRu_UnityTutorial/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
