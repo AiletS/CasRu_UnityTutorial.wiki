@@ -14,4 +14,4 @@
 ![](https://github.com/AiletS/CasRu_UnityTutorial/blob/9d689bcef646b65f066ffa4b1a9e1ae3b8342dbb/Images/Home/thumbnail00.png)|[[00. 何のゲームをどうやって作るの？]]
 ![](https://github.com/AiletS/CasRu_UnityTutorial/blob/f4fb2d8fc6ed96d9b3d2fb12894097487b25aaf4/Images/Home/thumbnail01.png)|[[01. Unity をインストールしよう]]
 ![](https://github.com/AiletS/CasRu_UnityTutorial/blob/f4fb2d8fc6ed96d9b3d2fb12894097487b25aaf4/Images/Home/thumbnail02.png)|[[02. Unityの操作を学ぼう]]
-![](https://github.com/AiletS/CasRu_UnityTutorial/blob/f4fb2d8fc6ed96d9b3d2fb12894097487b25aaf4/Images/Home/thumbnail02.png)|[[03. ゲームの素材の話]]
+![](https://github.com/AiletS/CasRu_UnityTutorial/blob/45fee558982eaeeee7019bde65ced3fd592ca852/Images/Home/thumbnail03.png)|[[03. ゲームの素材の話]]
